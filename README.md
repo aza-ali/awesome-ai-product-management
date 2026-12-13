@@ -45,6 +45,8 @@ AI-native or AI-augmented tools PMs actually use day to day.
 - <a href="https://www.granola.ai"><img src="./text/granola.svg" align="absmiddle" alt="Granola" /></a> — AI meeting capture and summarization.
 - <a href="https://kraftful.com"><img src="./text/kraftful.svg" align="absmiddle" alt="Kraftful" /></a> — Synthesizes app reviews, tickets, and surveys into themes.
 
+- [Nolyn Customer Feedback Analysis](https://www.nolyn.ai/tools/customer-feedback-analysis) — Groups supplied support notes and survey responses by theme, with distinct-customer counts and evidence rows.
+
 ## Frameworks & Mental Models
 
 Conceptual frames for thinking about AI products.
