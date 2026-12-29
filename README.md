@@ -25,6 +25,7 @@ AI-native or AI-augmented tools PMs actually use day to day.
 - <a href="https://claude.ai"><img src="./text/claude.svg" align="absmiddle" alt="Claude" /></a> — Long-context LLM for spec writing, research, and doc analysis.
 - <a href="https://notebooklm.google"><img src="./text/notebooklm.svg" align="absmiddle" alt="NotebookLM" /></a> — Multi-document Q&A across an uploaded corpus.
 - <a href="https://perplexity.ai"><img src="./text/perplexity.svg" align="absmiddle" alt="Perplexity" /></a> — Cited-source AI search for market and competitive research.
+- [PM AI Index](https://tools.effectiveprojectmanager.org) — Directory of AI tools for project managers, organized by task.
 
 ### Prototyping & code
 
